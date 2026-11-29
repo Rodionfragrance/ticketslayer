@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "week": "2026-W48",
  "yoy": {
   "food": 0.6,
@@ -22,14 +22,14 @@
  },
  "welt": {
   "kaub": {
-   "cm": 177,
-   "ts": "2026-11-28T12:45",
+   "cm": 157,
+   "ts": "2026-11-29T12:45",
    "state": "normal"
   },
   "brent": {
-   "usd": 95.44,
+   "usd": 90.84,
    "date": "2026-11-27",
-   "yoy": 51.2,
+   "yoy": 43.9,
    "src": "Yahoo BZ=F"
   },
   "suez": {
@@ -396,8 +396,11 @@
     "club": "S04",
     "heim": false,
     "gegner": "SC Paderborn 07",
-    "done": false,
-    "tore": null,
+    "done": true,
+    "tore": [
+     1,
+     8
+    ],
     "liga": "bl1"
    },
    {
