@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "week": "2026-W50",
  "yoy": {
   "food": 0.6,
@@ -22,20 +22,20 @@
  },
  "welt": {
   "kaub": {
-   "cm": 88,
-   "ts": "2026-12-07T14:15",
+   "cm": 79,
+   "ts": "2026-12-08T15:15",
    "state": "normal"
   },
   "brent": {
-   "usd": 92.06,
-   "date": "2026-12-07",
-   "yoy": 44.4,
+   "usd": 90.14,
+   "date": "2026-12-08",
+   "yoy": 44.2,
    "src": "Yahoo BZ=F"
   },
   "suez": {
-   "avg7": 42.1,
+   "avg7": 47.6,
    "base": 72,
-   "date": "2026-11-29"
+   "date": "2026-12-06"
   }
  },
  "kal": {
@@ -884,8 +884,8 @@
    }
   ],
   "autobahn": {
-   "n": 44,
-   "baustellen": 44,
+   "n": 41,
+   "baustellen": 41,
    "sperrungen": 0,
    "voll": 0,
    "liste": [
