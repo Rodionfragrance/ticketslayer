@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "week": "2026-W50",
  "yoy": {
   "food": 0.6,
@@ -22,14 +22,14 @@
  },
  "welt": {
   "kaub": {
-   "cm": 79,
-   "ts": "2026-12-08T15:15",
+   "cm": 75,
+   "ts": "2026-12-09T17:45",
    "state": "normal"
   },
   "brent": {
-   "usd": 90.14,
-   "date": "2026-12-08",
-   "yoy": 44.2,
+   "usd": 88.27,
+   "date": "2026-12-09",
+   "yoy": 42.5,
    "src": "Yahoo BZ=F"
   },
   "suez": {
@@ -884,11 +884,32 @@
    }
   ],
   "autobahn": {
-   "n": 41,
-   "baustellen": 41,
-   "sperrungen": 0,
+   "n": 43,
+   "baustellen": 40,
+   "sperrungen": 3,
    "voll": 0,
    "liste": [
+    {
+     "ab": "A1",
+     "typ": "closure",
+     "titel": "A1 - Beseitigung Unfallfolgen - AkD 63349",
+     "ort": " AS Hamm/Bergkamen (aus Richtung Fuchseggen)",
+     "voll": false
+    },
+    {
+     "ab": "A1",
+     "typ": "closure",
+     "titel": "A1 - Beseitigung Unfallfolgen - AkD 63397",
+     "ort": " AS Hamm/Bergkamen (aus Richtung Fuchseggen)",
+     "voll": false
+    },
+    {
+     "ab": "A445",
+     "typ": "closure",
+     "titel": "A445 - Erneuerung der Fahrbahn - AlD 59810",
+     "ort": " AS Werl-Zentrum (aus Richtung Werl-Nord)",
+     "voll": false
+    },
     {
      "ab": "A1",
      "typ": "roadworks",
@@ -908,27 +929,6 @@
      "typ": "roadworks",
      "titel": "A1 | Dortmund/Unna - Lichtendorf",
      "ort": " Münster -> Köln",
-     "voll": false
-    },
-    {
-     "ab": "A1",
-     "typ": "roadworks",
-     "titel": "A1 | Dortmund/Unna - Kamen-Zentrum",
-     "ort": " Dortmund -> Münster",
-     "voll": false
-    },
-    {
-     "ab": "A1",
-     "typ": "roadworks",
-     "titel": "A1 | Unna - Kamen-Zentrum",
-     "ort": " Dortmund -> Münster",
-     "voll": false
-    },
-    {
-     "ab": "A1",
-     "typ": "roadworks",
-     "titel": "A1 | Kamen-Zentrum - Unna",
-     "ort": " Münster -> Dortmund",
      "voll": false
     }
    ]
