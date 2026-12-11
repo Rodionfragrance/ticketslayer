@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "week": "2026-W50",
  "yoy": {
   "food": 0.6,
@@ -22,15 +22,15 @@
  },
  "welt": {
   "kaub": {
-   "cm": 82,
-   "ts": "2026-12-10T19:00",
+   "cm": 107,
+   "ts": "2026-12-11T20:30",
    "state": "normal"
   },
   "brent": {
-   "usd": 90.01,
-   "date": "2026-12-10",
-   "yoy": 44.7,
-   "src": "Yahoo BZ=F"
+   "usd": 101.36,
+   "date": "2026-12-08",
+   "yoy": 60.1,
+   "src": "FRED"
   },
   "suez": {
    "avg7": 47.6,
@@ -449,7 +449,10 @@
     "heim": false,
     "gegner": "Hamburger SV",
     "done": false,
-    "tore": null,
+    "tore": [
+     0,
+     0
+    ],
     "liga": "bl1"
    },
    {
@@ -884,25 +887,11 @@
    }
   ],
   "autobahn": {
-   "n": 42,
+   "n": 40,
    "baustellen": 39,
-   "sperrungen": 3,
+   "sperrungen": 1,
    "voll": 0,
    "liste": [
-    {
-     "ab": "A1",
-     "typ": "closure",
-     "titel": "A1 - Beseitigung Unfallfolgen - AkD 63349",
-     "ort": " AS Hamm/Bergkamen (aus Richtung Fuchseggen)",
-     "voll": false
-    },
-    {
-     "ab": "A1",
-     "typ": "closure",
-     "titel": "A1 - Beseitigung Unfallfolgen - AkD 63397",
-     "ort": " AS Hamm/Bergkamen (aus Richtung Fuchseggen)",
-     "voll": false
-    },
     {
      "ab": "A445",
      "typ": "closure",
@@ -929,6 +918,20 @@
      "typ": "roadworks",
      "titel": "A1 | Dortmund/Unna - Lichtendorf",
      "ort": " Münster -> Köln",
+     "voll": false
+    },
+    {
+     "ab": "A1",
+     "typ": "roadworks",
+     "titel": "A1 | Dortmund/Unna - Kamen-Zentrum",
+     "ort": " Dortmund -> Münster",
+     "voll": false
+    },
+    {
+     "ab": "A1",
+     "typ": "roadworks",
+     "titel": "A1 | Unna - Kamen-Zentrum",
+     "ort": " Dortmund -> Münster",
      "voll": false
     }
    ]
@@ -991,9 +994,7 @@
    }
   ]
  },
- "errors": [
-  "Brent FRED: The read operation timed out"
- ],
+ "errors": [],
  "hist": {
   "2026-W42": {
    "period": "2026-09",
