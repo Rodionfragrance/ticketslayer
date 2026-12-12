@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "week": "2026-W50",
  "yoy": {
   "food": 0.6,
@@ -22,8 +22,8 @@
  },
  "welt": {
   "kaub": {
-   "cm": 107,
-   "ts": "2026-12-11T20:30",
+   "cm": 143,
+   "ts": "2026-12-12T19:00",
    "state": "normal"
   },
   "brent": {
@@ -448,10 +448,10 @@
     "club": "S04",
     "heim": false,
     "gegner": "Hamburger SV",
-    "done": false,
+    "done": true,
     "tore": [
-     0,
-     0
+     3,
+     1
     ],
     "liga": "bl1"
    },
@@ -461,8 +461,11 @@
     "club": "BVB",
     "heim": true,
     "gegner": "FC Augsburg",
-    "done": false,
-    "tore": null,
+    "done": true,
+    "tore": [
+     4,
+     2
+    ],
     "liga": "bl1"
    },
    {
@@ -516,7 +519,7 @@
     "liga": "bl1"
    },
    {
-    "d": "2027-01-13",
+    "d": "2027-01-14",
     "t": "20:30",
     "club": "S04",
     "heim": true,
