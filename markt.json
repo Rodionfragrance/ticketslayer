@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-10",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "week": "2026-W51",
  "yoy": {
   "food": 0.6,
@@ -22,8 +22,8 @@
  },
  "welt": {
   "kaub": {
-   "cm": 201,
-   "ts": "2026-12-16T00:00",
+   "cm": 199,
+   "ts": "2026-12-16T15:15",
    "state": "normal"
   },
   "brent": {
@@ -890,11 +890,18 @@
    }
   ],
   "autobahn": {
-   "n": 43,
-   "baustellen": 42,
-   "sperrungen": 1,
+   "n": 40,
+   "baustellen": 38,
+   "sperrungen": 2,
    "voll": 0,
    "liste": [
+    {
+     "ab": "A2",
+     "typ": "closure",
+     "titel": "A2 - Fahrbahnreparatur - AkD 64579",
+     "ort": " AS Hamm (aus Richtung Rhynern)",
+     "voll": false
+    },
     {
      "ab": "A445",
      "typ": "closure",
@@ -928,13 +935,6 @@
      "typ": "roadworks",
      "titel": "A1 | Dortmund/Unna - Westhofener Kreuz",
      "ort": " Münster -> Köln",
-     "voll": false
-    },
-    {
-     "ab": "A1",
-     "typ": "roadworks",
-     "titel": "A1 | Dortmund/Unna - Kamen-Zentrum",
-     "ort": " Dortmund -> Münster",
      "voll": false
     }
    ]
