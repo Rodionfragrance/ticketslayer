@@ -1,29 +1,29 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
- "period": "2026-10",
- "fetched": "2026-12-17",
+ "period": "2026-11",
+ "fetched": "2026-12-18",
  "week": "2026-W51",
  "yoy": {
-  "food": 0.6,
-  "poultry": 3.0,
-  "pork": -4.5,
-  "beef": 2.0,
-  "meatprep": -0.6,
-  "oils": -9.3,
-  "veg": 8.8,
-  "bread": 1.5,
-  "soft": -1.1,
-  "beer": 3.8,
-  "coffee": -4.7,
-  "fuel": 28.6,
-  "diesel": 39.6,
-  "elec": -5.2,
-  "gas": -1.1
+  "food": 0.8,
+  "poultry": 1.6,
+  "pork": -3.7,
+  "beef": 0.4,
+  "meatprep": -1.8,
+  "oils": -7.7,
+  "veg": 9.2,
+  "bread": 1.4,
+  "soft": 1.5,
+  "beer": 2.4,
+  "coffee": -5.3,
+  "fuel": 19.5,
+  "diesel": 33.0,
+  "elec": -3.9,
+  "gas": 0.4
  },
  "welt": {
   "kaub": {
-   "cm": 191,
-   "ts": "2026-12-17T10:45",
+   "cm": 182,
+   "ts": "2026-12-18T10:30",
    "state": "normal"
   },
   "brent": {
@@ -890,25 +890,11 @@
    }
   ],
   "autobahn": {
-   "n": 35,
-   "baustellen": 33,
-   "sperrungen": 2,
+   "n": 32,
+   "baustellen": 32,
+   "sperrungen": 0,
    "voll": 0,
    "liste": [
-    {
-     "ab": "A2",
-     "typ": "closure",
-     "titel": "A2 - Fahrbahnreparatur - AkD 64579",
-     "ort": " AS Hamm (aus Richtung Rhynern)",
-     "voll": false
-    },
-    {
-     "ab": "A445",
-     "typ": "closure",
-     "titel": "A445 - Erneuerung der Fahrbahn - AlD 59810",
-     "ort": " AS Werl-Zentrum (aus Richtung Werl-Nord)",
-     "voll": false
-    },
     {
      "ab": "A1",
      "typ": "roadworks",
@@ -935,6 +921,20 @@
      "typ": "roadworks",
      "titel": "A1 | Dortmund/Unna - Westhofener Kreuz",
      "ort": " Münster -> Köln",
+     "voll": false
+    },
+    {
+     "ab": "A1",
+     "typ": "roadworks",
+     "titel": "A1 | Dortmund/Unna - Kamen-Zentrum",
+     "ort": " Dortmund -> Münster",
+     "voll": false
+    },
+    {
+     "ab": "A1",
+     "typ": "roadworks",
+     "titel": "A1 | Unna - Kamen-Zentrum",
+     "ort": " Dortmund -> Münster",
      "voll": false
     }
    ]
