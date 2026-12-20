@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-11",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "week": "2026-W51",
  "yoy": {
   "food": 0.8,
@@ -22,15 +22,15 @@
  },
  "welt": {
   "kaub": {
-   "cm": 168,
-   "ts": "2026-12-19T10:00",
+   "cm": 160,
+   "ts": "2026-12-20T10:15",
    "state": "normal"
   },
   "brent": {
-   "usd": 83.33,
-   "date": "2026-12-15",
-   "yoy": 35.4,
-   "src": "FRED"
+   "usd": 87.8,
+   "date": "2026-12-18",
+   "yoy": 46.8,
+   "src": "Yahoo BZ=F"
   },
   "suez": {
    "avg7": 42.6,
@@ -474,8 +474,11 @@
     "club": "BVB",
     "heim": false,
     "gegner": "RB Leipzig",
-    "done": false,
-    "tore": null,
+    "done": true,
+    "tore": [
+     0,
+     2
+    ],
     "liga": "bl1"
    },
    {
@@ -570,7 +573,7 @@
    },
    {
     "d": "2027-01-30",
-    "t": "15:30",
+    "t": "18:30",
     "club": "S04",
     "heim": false,
     "gegner": "FC Bayern München",
@@ -579,8 +582,8 @@
     "liga": "bl1"
    },
    {
-    "d": "2027-01-30",
-    "t": "15:30",
+    "d": "2027-01-31",
+    "t": "17:30",
     "club": "BVB",
     "heim": true,
     "gegner": "TSG Hoffenheim",
@@ -599,11 +602,21 @@
     "liga": "bl1"
    },
    {
-    "d": "2027-02-06",
-    "t": "15:30",
+    "d": "2027-02-07",
+    "t": "17:30",
     "club": "BVB",
     "heim": false,
     "gegner": "SC Paderborn 07",
+    "done": false,
+    "tore": null,
+    "liga": "bl1"
+   },
+   {
+    "d": "2027-02-12",
+    "t": "20:30",
+    "club": "S04",
+    "heim": false,
+    "gegner": "SV 07 Elversberg",
     "done": false,
     "tore": null,
     "liga": "bl1"
@@ -619,11 +632,11 @@
     "liga": "bl1"
    },
    {
-    "d": "2027-02-13",
-    "t": "15:30",
+    "d": "2027-02-19",
+    "t": "20:30",
     "club": "S04",
-    "heim": false,
-    "gegner": "SV 07 Elversberg",
+    "heim": true,
+    "gegner": "SC Freiburg",
     "done": false,
     "tore": null,
     "liga": "bl1"
@@ -634,16 +647,6 @@
     "club": "BVB",
     "heim": false,
     "gegner": "SV Werder Bremen",
-    "done": false,
-    "tore": null,
-    "liga": "bl1"
-   },
-   {
-    "d": "2027-02-20",
-    "t": "15:30",
-    "club": "S04",
-    "heim": true,
-    "gegner": "SC Freiburg",
     "done": false,
     "tore": null,
     "liga": "bl1"
@@ -997,7 +1000,9 @@
    }
   ]
  },
- "errors": [],
+ "errors": [
+  "Brent FRED: HTTP Error 403: Forbidden"
+ ],
  "hist": {
   "2026-W42": {
    "period": "2026-09",
