@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-11",
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "week": "2026-W52",
  "yoy": {
   "food": 0.8,
@@ -22,8 +22,8 @@
  },
  "welt": {
   "kaub": {
-   "cm": 141,
-   "ts": "2026-12-24T11:15",
+   "cm": 138,
+   "ts": "2026-12-25T11:30",
    "state": "normal"
   },
   "brent": {
