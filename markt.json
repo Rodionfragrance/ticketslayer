@@ -1,7 +1,7 @@
 {
  "src": "Eurostat HICP Deutschland (prc_hicp_minr, Veränderung zum Vorjahresmonat)",
  "period": "2026-11",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "week": "2026-W53",
  "yoy": {
   "food": 0.8,
@@ -22,8 +22,8 @@
  },
  "welt": {
   "kaub": {
-   "cm": 159,
-   "ts": "2026-12-31T11:45",
+   "cm": 161,
+   "ts": "2027-01-01T12:00",
    "state": "normal"
   },
   "brent": {
@@ -40,50 +40,6 @@
  },
  "kal": {
   "feiertage": [
-   {
-    "d": "2026-01-01",
-    "name": "Neujahr"
-   },
-   {
-    "d": "2026-04-03",
-    "name": "Karfreitag"
-   },
-   {
-    "d": "2026-04-06",
-    "name": "Ostermontag"
-   },
-   {
-    "d": "2026-05-01",
-    "name": "Tag der Arbeit"
-   },
-   {
-    "d": "2026-05-14",
-    "name": "Christi Himmelfahrt"
-   },
-   {
-    "d": "2026-05-25",
-    "name": "Pfingstmontag"
-   },
-   {
-    "d": "2026-06-04",
-    "name": "Fronleichnam"
-   },
-   {
-    "d": "2026-10-03",
-    "name": "Tag der Deutschen Einheit"
-   },
-   {
-    "d": "2026-11-01",
-    "name": "Allerheiligen"
-   },
-   {
-    "d": "2026-12-25",
-    "name": "Erster Weihnachtstag"
-   },
-   {
-    "d": "2026-12-26",
-    "name": "Zweiter Weihnachtstag"
-   },
    {
     "d": "2027-01-01",
     "name": "Neujahr"
@@ -126,6 +82,50 @@
    },
    {
     "d": "2027-12-26",
+    "name": "Zweiter Weihnachtstag"
+   },
+   {
+    "d": "2028-01-01",
+    "name": "Neujahr"
+   },
+   {
+    "d": "2028-04-14",
+    "name": "Karfreitag"
+   },
+   {
+    "d": "2028-04-17",
+    "name": "Ostermontag"
+   },
+   {
+    "d": "2028-05-01",
+    "name": "Tag der Arbeit"
+   },
+   {
+    "d": "2028-05-25",
+    "name": "Christi Himmelfahrt"
+   },
+   {
+    "d": "2028-06-05",
+    "name": "Pfingstmontag"
+   },
+   {
+    "d": "2028-06-15",
+    "name": "Fronleichnam"
+   },
+   {
+    "d": "2028-10-03",
+    "name": "Tag der Deutschen Einheit"
+   },
+   {
+    "d": "2028-11-01",
+    "name": "Allerheiligen"
+   },
+   {
+    "d": "2028-12-25",
+    "name": "Erster Weihnachtstag"
+   },
+   {
+    "d": "2028-12-26",
     "name": "Zweiter Weihnachtstag"
    }
   ],
@@ -947,31 +947,6 @@
   },
   "ferien": [
    {
-    "s": "2025-12-22",
-    "e": "2026-01-06",
-    "name": "Weihnachtsferien"
-   },
-   {
-    "s": "2026-03-30",
-    "e": "2026-04-11",
-    "name": "Osterferien"
-   },
-   {
-    "s": "2026-05-26",
-    "e": "2026-05-26",
-    "name": "Pfingstferien"
-   },
-   {
-    "s": "2026-07-20",
-    "e": "2026-09-01",
-    "name": "Sommerferien"
-   },
-   {
-    "s": "2026-10-17",
-    "e": "2026-10-31",
-    "name": "Herbstferien"
-   },
-   {
     "s": "2026-12-23",
     "e": "2027-01-06",
     "name": "Weihnachtsferien"
@@ -999,6 +974,26 @@
    {
     "s": "2027-12-24",
     "e": "2028-01-08",
+    "name": "Weihnachtsferien"
+   },
+   {
+    "s": "2028-04-10",
+    "e": "2028-04-22",
+    "name": "Osterferien"
+   },
+   {
+    "s": "2028-07-10",
+    "e": "2028-08-22",
+    "name": "Sommerferien"
+   },
+   {
+    "s": "2028-10-23",
+    "e": "2028-11-04",
+    "name": "Herbstferien"
+   },
+   {
+    "s": "2028-12-21",
+    "e": "2029-01-05",
     "name": "Weihnachtsferien"
    }
   ]
